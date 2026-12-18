@@ -8,9 +8,13 @@
   <a href="https://mightysnips.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <sub><b>Quick links:</b> &nbsp;<a href="#-featured-projects">Projects</a> · <a href="#%EF%B8%8F-technical-skills">Skills</a> · <a href="#-experience">Experience</a> · <a href="#-certifications--achievements">Achievements</a> · <a href="https://github.com/mightysnips?tab=repositories">All repos</a></sub>
+</p>
+
 ---
 
-### About Me
+### 👋 About Me
 
 I'm a Computer Science Engineering undergraduate at **SRM Institute of Science and Technology** (CGPA: 8.77/10), focused on building scalable, full-stack applications with intelligent, AI-driven features. I enjoy taking systems from architecture to deployment — from designing data models and REST APIs to shipping polished, production-ready interfaces.
 
@@ -18,7 +22,9 @@ My recent work spans **conversational AI systems (RAG pipelines)**, **cross-plat
 
 ---
 
-### Experience
+---
+
+### 💼 Experience
 
 **Software Engineering Job Simulation** — *JPMorgan Chase & Co. (via Forage)* · Jun 2026
 - Built the **Midas** transaction-processing service in **Java / Spring Boot**, integrating **Kafka**, a SQL database, and a REST API into a unified backend pipeline.
@@ -30,7 +36,9 @@ My recent work spans **conversational AI systems (RAG pipelines)**, **cross-plat
 
 ---
 
-### Featured Projects
+---
+
+### 🚀 Featured Projects
 
 #### 🎓 Acadix AI — Intelligent University Campus Assistant
 `Python` `React` `PostgreSQL` `LLM` `RAG` `Vite`
@@ -39,8 +47,8 @@ My recent work spans **conversational AI systems (RAG pipelines)**, **cross-plat
 - Implemented a **Retrieval-Augmented Generation (RAG)** pipeline with document ingestion and vector-based retrieval, grounding responses in verified institutional knowledge.
 - Developed a responsive React + Vite + Tailwind frontend with real-time chat, push notifications, and role-based dashboards for students and faculty.
 
-#### ⚛️ AtomVerse — Interactive 3D Periodic Table Explorer
-`Three.js` `GSAP` `JavaScript` `GitHub Pages` — [Live Demo](https://mightysnips.github.io/AtomVerse/)
+#### ⚛️ [AtomVerse — Interactive 3D Periodic Table Explorer](https://github.com/mightysnips/Atomverse)
+`Three.js` `GSAP` `JavaScript` `GitHub Pages` — [▶ Live Demo](https://mightysnips.github.io/AtomVerse/)
 - Built a research-grade educational web app with real-time 3D visualization of all 118 elements, including physically accurate electron shell configurations and relativistic velocity effects for high-Z atoms.
 - Added a **Research Mode** surfacing recent (2024–26) atomic discoveries, extending its relevance beyond education into active chemistry research.
 - Deployed fully client-side on GitHub Pages — zero backend, open source, used as a teaching and research aid.
@@ -49,7 +57,9 @@ My recent work spans **conversational AI systems (RAG pipelines)**, **cross-plat
 
 ---
 
-### Technical Skills
+---
+
+### 🛠️ Technical Skills
 
 **Languages**
 <br>
@@ -88,7 +98,7 @@ My recent work spans **conversational AI systems (RAG pipelines)**, **cross-plat
 
 ---
 
-### Certifications & Achievements
+### 🏆 Certifications & Achievements
 
 - 🥈 **2nd Place — IFQM Case Study Writing Competition**: Conceptualized *"VIVEK Architecture"* — a large-scale AI framework for collective AI integration within the legal court system, targeting case intelligence management and judicial backlog reduction.
 - 📜 **Data Structures & Algorithms Certification** — arrays, linked lists, trees, graphs, recursion, and advanced sorting techniques.
@@ -96,7 +106,7 @@ My recent work spans **conversational AI systems (RAG pipelines)**, **cross-plat
 
 ---
 
-### GitHub Stats
+### 📈 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mightysnips&show_icons=true&theme=default&hide_border=true" />
